@@ -1,7 +1,7 @@
 # Funding Disclosure
 
 Work: PP-SPEC-036: Proof of Efficacy Mapping to AAGATE
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
